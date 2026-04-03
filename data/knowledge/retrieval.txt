@@ -1,0 +1,1 @@
+Retrieval works by loading local text files, chunking them into smaller passages, tokenizing the text, and scoring similarity between the query and each chunk. The highest scoring chunks are returned as evidence for downstream agents.

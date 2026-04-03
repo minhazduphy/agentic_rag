@@ -1,0 +1,1 @@
+This project uses an agentic RAG architecture with typed state, reusable tools, memory abstractions, and a deterministic orchestration layer. Core controls include routing, planning, validation, and constrained tool usage.

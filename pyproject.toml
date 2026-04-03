@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-rag-app"
+version = "0.1.0"
+description = "A production-shaped agentic RAG application using FastAPI and typed orchestration."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.111.0",
+  "uvicorn>=0.30.0",
+  "pydantic>=2.7.0",
+  "pyyaml>=6.0.1",
+  "httpx>=0.27.0",
+  "pytest>=8.2.0"
+]
+
+[project.optional-dependencies]
+dev = ["pytest-cov>=5.0.0", "ruff>=0.5.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

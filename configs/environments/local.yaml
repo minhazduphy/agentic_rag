@@ -1,0 +1,4 @@
+app_env: local
+log_level: INFO
+model_provider: local
+embedding_provider: local

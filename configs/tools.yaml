@@ -1,0 +1,13 @@
+local_retrieval:
+  enabled: true
+  type: retrieval
+  backend: local_cosine
+
+knowledge_file_reader:
+  enabled: true
+  type: file_reader
+  path: data/knowledge
+
+calculator:
+  enabled: true
+  type: deterministic_math

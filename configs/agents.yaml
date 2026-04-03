@@ -1,0 +1,18 @@
+researcher:
+  enabled: true
+  model: local-fallback
+  tools:
+    - local_retrieval
+    - knowledge_file_reader
+
+analyst:
+  enabled: true
+  model: local-fallback
+  tools:
+    - calculator
+
+writer:
+  enabled: true
+  model: local-fallback
+  tools:
+    - reference_formatter

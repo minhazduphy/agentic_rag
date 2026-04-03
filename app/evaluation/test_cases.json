@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What are the main controls in this project?",
+    "top_k": 4,
+    "must_contain_any": ["control", "state", "tool", "agent"]
+  },
+  {
+    "question": "How does retrieval work in this system?",
+    "top_k": 4,
+    "must_contain_any": ["retrieval", "chunk", "source", "knowledge"]
+  }
+]
